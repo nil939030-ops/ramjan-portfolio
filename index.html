@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD. Ramjan Ali | Equipment Maintenance Engineer</title>
+<style>
+:root{
+  --navy:#071A2D; --navy2:#0D2A42; --blue:#1687F5;
+  --cyan:#42C6FF; --bg:#F4F7FB; --text:#243447;
+  --muted:#64748B; --white:#FFFFFF; --border:#E3EAF2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{text-decoration:none}
+.container{width:min(1120px,92%);margin:auto}
+
+/* HERO */
+.hero{min-height:560px;color:white;background:
+linear-gradient(115deg,rgba(7,26,45,.97),rgba(13,42,66,.91)),
+radial-gradient(circle at 80% 20%,#1687f566,transparent 32%);
+display:flex;align-items:center;padding:80px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 300px;gap:70px;align-items:center}
+.badge{display:inline-block;color:#8DDBFF;background:#1687F520;border:1px solid #5cc8ff55;padding:7px 14px;border-radius:30px;font-size:13px;letter-spacing:.5px}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.05;margin:16px 0 12px;letter-spacing:1px}
+.hero h1 span{color:var(--cyan)}
+.role{font-size:22px;color:#D8E8F6;margin-bottom:16px}
+.intro{max-width:690px;color:#B8CBDC;font-size:16px}
+.hero-photo{width:270px;height:270px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:7px solid #ffffff1a;outline:2px solid var(--cyan);box-shadow:0 20px 60px #0008}
+.actions{margin-top:25px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:bold;transition:.25s}
+.btn.primary{background:var(--blue);color:white}.btn.secondary{border:1px solid #83BFE3;color:white}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:99;background:#071A2DF5;border-bottom:1px solid #ffffff12}
+.nav-inner{min-height:62px;display:flex;align-items:center;justify-content:center;gap:28px;overflow-x:auto;white-space:nowrap}
+nav a{color:#C8D8E6;font-size:14px;font-weight:bold}nav a:hover{color:var(--cyan)}
+
+/* SECTIONS */
+section{padding:78px 0}
+.section-tag{color:var(--blue);font-weight:bold;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.section-title{font-size:34px;color:var(--navy);margin:4px 0 28px;line-height:1.2}
+.section-title:after{content:"";display:block;width:58px;height:4px;background:var(--blue);border-radius:8px;margin-top:12px}
+.alt{background:white}
+.grid-2{display:grid;grid-template-columns:1.05fr .95fr;gap:28px}
+.card{background:white;border:1px solid var(--border);border-radius:16px;padding:25px;box-shadow:0 10px 30px #1020300a}
+.alt .card{background:#FAFCFE}
+.card h3{color:var(--navy);font-size:20px;margin-bottom:3px}
+.company{color:var(--blue);font-weight:bold}
+.date{color:var(--muted);font-size:14px;margin:4px 0 13px}
+ul{padding-left:20px}li{margin:7px 0}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.info div{padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--border)}
+.info strong{display:block;color:var(--navy);font-size:13px}
+.info span{font-size:14px;color:var(--muted)}
+
+/* SKILLS */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.skill{background:white;border:1px solid var(--border);border-radius:11px;padding:15px;font-size:14px;font-weight:bold}
+.skill:before{content:"✓";color:var(--blue);margin-right:9px}
+
+/* EXPERIENCE */
+.timeline{display:grid;gap:18px}
+.job{border-left:4px solid var(--blue)}
+.job ul{color:#4B5D70}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.contact-item{padding:18px;background:var(--bg);border:1px solid var(--border);border-radius:12px}
+.contact-item b{display:block;color:var(--navy);font-size:13px;margin-bottom:3px}
+.contact-item a{color:var(--blue);word-break:break-word}
+footer{background:var(--navy);color:#9EB4C8;text-align:center;padding:28px 15px;font-size:14px}
+
+@media(max-width:800px){
+.hero{min-height:auto;padding:65px 0}.hero-grid,.grid-2{grid-template-columns:1fr;text-align:center;gap:35px}
+.hero-photo{width:210px;height:210px}.hero-grid>div:last-child{order:-1}.intro{margin:auto}
+.actions{justify-content:center}.skills{grid-template-columns:repeat(2,1fr)}
+.info,.contact-grid{grid-template-columns:1fr}.section-title{font-size:29px}
+.nav-inner{justify-content:flex-start;padding:0 15px;gap:20px}
+}
+@media(max-width:480px){section{padding:58px 0}.skills{grid-template-columns:1fr}.card{padding:20px}.hero h1{font-size:40px}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">6+ YEARS OF PROFESSIONAL EXPERIENCE</span>
+      <h1>MD. <span>RAMJAN ALI</span></h1>
+      <div class="role">Equipment Maintenance Engineer</div>
+      <p class="intro">Experienced maintenance professional in mobile phone manufacturing, specializing in preventive maintenance, breakdown troubleshooting, machine installation, commissioning and production line support.</p>
+      <div class="actions">
+        <a class="btn primary" href="#experience">View Experience</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+      </div>
+    </div>
+    <div><img src="profile.jpg" class="hero-photo" alt="MD. Ramjan Ali Profile Photo"></div>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a>
+    <a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<section id="about">
+<div class="container">
+<div class="section-tag">About Me</div><h2 class="section-title">Professional Profile</h2>
+<div class="grid-2">
+  <div class="card">
+    <p>I am an Equipment Maintenance Engineer with more than six years of professional experience in industrial and mobile phone manufacturing environments.</p>
+    <p>I have experience in preventive and corrective maintenance, electrical and mechanical troubleshooting, machine installation and commissioning, equipment calibration, PLC basics, pneumatics, root cause analysis, ESD control and production support.</p>
+  </div>
+  <div class="info">
+    <div><strong>NAME</strong><span>MD. Ramjan Ali</span></div>
+    <div><strong>EXPERIENCE</strong><span>6+ Years</span></div>
+    <div><strong>ROLE</strong><span>Maintenance Engineer</span></div>
+    <div><strong>LOCATION</strong><span>Rupganj, Narayanganj</span></div>
+    <div><strong>LANGUAGES</strong><span>Bangla & English</span></div>
+    <div><strong>INDUSTRY</strong><span>Mobile Manufacturing</span></div>
+  </div>
+</div></div>
+</section>
+
+<section class="alt" id="experience"><div class="container">
+<div class="section-tag">Career Journey</div><h2 class="section-title">Professional Experience</h2>
+<div class="timeline">
+<div class="card job"><h3>Equipment Maintenance Engineer</h3><div class="company">Best Tycoon Enterprise Ltd. (Vivo Mobile Bangladesh)</div><div class="date">Nov 2020 – Present</div>
+<ul>
+<li>Preventive and corrective maintenance for CKD, Assembly, Testing and Packing production lines.</li>
+<li>Install, commission and optimize production equipment.</li>
+<li>Program and configure Auto Screw, Plasma, Laser Marking, Axon Glue, CCD Inspection and Silicone Gel machines.</li>
+<li>Electrical, electronic and mechanical troubleshooting to reduce machine downtime.</li>
+<li>Provide technical support during machine setup and production changeovers.</li>
+<li>Configure and verify QR code-based machine authorization systems.</li>
+<li>Maintain equipment calibration and maintenance records.</li>
+<li>Maintain 6S and workplace safety standards.</li>
+<li>Perform ESD audits, inspections, EOS measurements and compliance reporting.</li>
+</ul></div>
+
+<div class="card job"><h3>Production Monitor</h3><div class="company">Edison Industries Ltd. (Symphony Mobile Factory)</div><div class="date">Jan 2019 – Dec 2019</div>
+<ul><li>Monitored daily production activities.</li><li>Coordinated manpower allocation.</li><li>Supported production efficiency improvement.</li><li>Coordinated with supervisors for smooth production operation.</li></ul></div>
+
+<div class="card job"><h3>Sub Assistant Engineer (Electrical Maintenance)</h3><div class="company">ASBRM Ambient Steel BD Ltd.</div><div class="date">Mar 2018 – Dec 2018</div>
+<ul><li>Maintenance of three-phase induction and DC motors.</li><li>Maintenance of overhead cranes.</li><li>Preventive maintenance of production machines.</li><li>Electrical troubleshooting.</li></ul></div>
+</div></div></section>
+
+<section id="skills"><div class="container">
+<div class="section-tag">What I Do</div><h2 class="section-title">Core & Technical Skills</h2>
+<div class="skills">
+<div class="skill">Preventive Maintenance (PM)</div><div class="skill">Corrective & Breakdown Maintenance</div><div class="skill">Machine Installation & Commissioning</div>
+<div class="skill">Machine Calibration</div><div class="skill">Electrical Maintenance</div><div class="skill">Mechanical Maintenance</div>
+<div class="skill">Electrical & Mechanical Troubleshooting</div><div class="skill">PLC Basics</div><div class="skill">Pneumatic Systems</div>
+<div class="skill">Root Cause Analysis (RCA)</div><div class="skill">6S</div><div class="skill">ESD Control & Compliance</div>
+<div class="skill">EOS Analysis</div><div class="skill">Grounding Verification</div><div class="skill">ESD Audit & Report Preparation</div>
+<div class="skill">MS Word, Excel & PowerPoint</div>
+</div></div></section>
+
+<section class="alt" id="education"><div class="container">
+<div class="section-tag">Academic Background</div><h2 class="section-title">Education & Training</h2>
+<div class="grid-2">
+<div class="card"><h3>Diploma in Engineering</h3><div class="company">Munshiganj Polytechnic Institute</div><p>Major: Electronics</p><p>Passing Year: 2017</p><p>GPA: 3.12 out of 4.00</p></div>
+<div class="card"><h3>Secondary School Certificate</h3><div class="company">Shahzadpur Model Pilot High School</div><p>Major: General Mechanics</p><p>Passing Year: 2013</p><p>GPA: 4.54 out of 5.00</p></div>
+</div>
+<div class="card" style="margin-top:18px"><h3>Professional Training</h3><ul><li>Industrial Attachment on PLC</li><li>MS Office Applications</li><li>Fire Prevention & Safety</li><li>Communication & Leadership</li></ul></div>
+</div></section>
+
+<section id="contact"><div class="container">
+<div class="section-tag">Get In Touch</div><h2 class="section-title">Contact Me</h2>
+<div class="contact-grid">
+<div class="contact-item"><b>PHONE</b><a href="tel:+8801738662707">+8801738662707</a></div>
+<div class="contact-item"><b>EMAIL</b><a href="mailto:romzanali612@gmail.com">romzanali612@gmail.com</a></div>
+<div class="contact-item"><b>LOCATION</b>Rupganj, Narayanganj, Bangladesh</div>
+<div class="contact-item"><b>LINKEDIN</b><a href="https://linkedin.com/in/md-ramjan-ali-38708a1a5">linkedin.com/in/md-ramjan-ali-38708a1a5</a></div>
+</div>
+<div class="actions"><a class="btn primary" href="https://wa.me/8801738662707">WhatsApp Me</a></div>
+</div></section>
+
+<footer>© 2026 MD. Ramjan Ali &nbsp; | &nbsp; Equipment Maintenance Engineer</footer>
+</body>
+</html>
